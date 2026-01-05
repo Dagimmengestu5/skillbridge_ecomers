@@ -1,24 +1,29 @@
-This is a clean, professional README.md tailored for your Dagi Store e-commerce project. It highlights the premium design, the authentication flow, and the technical stack you are using.
+<p align="center">⚡ DAGI STORE</p>
+<p align="center"> <strong>The Future of High-Performance Computing Hardware.</strong>
 
-⚡ Dagi Store | Next-Gen Computer E-Commerce
-Dagi Store is a premium, high-performance e-commerce platform designed for tech enthusiasts. It features a minimalist white-themed interface, real-time product synchronization, and a secure "Login-to-View" architecture.
 
-✨ Key Features
-Premium Minimalist UI: A clean, Apple-style white aesthetic using the Plus Jakarta Sans typeface.
+A premium, white-themed e-commerce experience built for speed and elegance. </p>
 
-Intelligent Auth Guard: Users can browse products, but clicking "View Details" immediately redirects them to a sleek login page.
+<p align="center"> <img src="https://img.shields.io/badge/Version-1.0.0-4f46e5?style=for-the-badge" alt="Version"> <img src="https://img.shields.io/badge/Node.js-LTS-339933?style=for-the-badge&logo=node.js" alt="Node JS"> <img src="https://img.shields.io/badge/Express-Backend-000000?style=for-the-badge&logo=express" alt="Express"> <img src="https://img.shields.io/badge/UI-Minimalist-white?style=for-the-badge" alt="UI Style"> </p>
 
-Dynamic Product Grid: Real-time fetching and randomization of hardware from the database.
+💎 The Experience
+Dagi Store isn't just a shop; it's a curated hardware boutique. Built with a Light-First philosophy, it mimics the high-end aesthetic of Apple and Linear.
 
-Smart Redirects: After logging in, users are automatically sent back to the specific product they were interested in.
+🌟 Key Highlights
+Minimalist White Aesthetics: Pure white backgrounds (#FFFFFF) combined with soft indigo accents (#4F46E5).
 
-Glassmorphism Design: Modern navigation with blur effects and responsive transitions.
+Smart "Auth-on-Demand": Users can explore the catalog freely, but technical specifications are locked behind a seamless login wall.
 
-🛠️ Tech Stack
-Backend: Node.js with Express.js
+Real-Time Sync: Direct integration with the product database for instant stock and price updates.
 
-Frontend: Vanilla JS / HTML5 / CSS3 (Modern Flexbox & Grid)
+Persistent Redirects: Our intelligent routing remembers what you were looking at and brings you back after login.
 
-Security: JWT (JSON Web Tokens) & LocalStorage Auth
+🛠️ Technical Architecture
+Core Stack
+Engine: Node.js + Express
 
-Styling: Custom CSS with Glassmorphism and Responsive Design
+Security: JWT-based stateless authentication
+
+Frontend: Modern ES6+ JavaScript, CSS Grid, and Glassmorphism
+
+Typography: Plus Jakarta Sans (The gold standard for modern SaaS)
